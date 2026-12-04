@@ -1,5 +1,9 @@
 const express = require('express')
+require('dotenv').config()
+
 const app = express();
+
+const PORT = process.env.PORT
 
 app.get('/',(req,res)=>{
     res.json({
@@ -7,6 +11,6 @@ app.get('/',(req,res)=>{
     })
 })
 
-app.listen(5000,()=>{
-    console.log(`Server Is Running At PORT : 5000`);
+app.listen(PORT,()=>{
+    console.log(`Server Is Running At PORT : ${PORT}`);
 })

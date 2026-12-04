@@ -11,6 +11,8 @@ app.get('/',(req,res)=>{
     })
 })
 
+app.use("/api/employe", require("./routes/employesRoutes"))
+
 app.listen(PORT,()=>{
     console.log(`Server Is Running At PORT : ${PORT}`);
 })
